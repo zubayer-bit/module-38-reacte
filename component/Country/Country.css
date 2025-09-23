@@ -1,0 +1,14 @@
+.country-visited{
+    background-color: aquamarine;
+}
+
+/* .country-not-visited{
+    border-color: cornflowerblue;
+} */
+.country{
+    border-radius: 20px;
+    border: 2px solid salmon;
+    margin: 20px;
+    padding: 20px;
+
+}
